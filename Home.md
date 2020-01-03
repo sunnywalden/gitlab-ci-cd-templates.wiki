@@ -3,7 +3,7 @@
 
 提供代码质量自动检查机制（详细方案设计请见新CI方案）。
 
-![](https://github.com/sunnywalden/gitlab-ci-cd-templates/blob/master/pics/readme_pipeline_status.png)
+[](pics/readme_pipeline_status.png)
 
 1.大平台后端工程合并代码触发CI流程自动执行（粒度为服务级别，如merge请求同时修改了user及general，则整个CI流程仅针对user于general应用进行）；
 
