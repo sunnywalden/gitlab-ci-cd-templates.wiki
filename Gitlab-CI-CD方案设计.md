@@ -5,7 +5,18 @@
 项目覆盖率正则
 
  
+Below are examples of regex for existing tools:
 
+Simplecov (Ruby) - \(\d+.\d+\%\) covered
+pytest-cov (Python) - ^TOTAL.+?(\d+\%)$
+phpunit --coverage-text --colors=never (PHP) - ^\s*Lines:\s*\d+.\d+\%
+gcovr (C/C++) - ^TOTAL.*\s+(\d+\%)$
+tap --coverage-report=text-summary (NodeJS) - ^Statements\s*:\s*([^%]+)
+nyc npm test (NodeJS) - All files[^|]*\|[^|]*\s+([\d\.]+)
+excoveralls (Elixir) - \[TOTAL\]\s+(\d+\.\d+)%
+mix test --cover (Elixir) - \d+.\d+\%\s+\|\s+Total
+JaCoCo (Java/Kotlin) Total.*?([0-9]{1,3})%
+go test -cover (Go) coverage: \d+.\d+% of statements
  
 
  
@@ -78,11 +89,7 @@
 
  
 
- 
 
- 
-
-地址： https://sonar.tezign.com/
 
  
 
@@ -158,7 +165,7 @@ Gitlab-ci模板工程
 
  
 
-https://git.tezign.com/tezign_dev/ci-templates
+[模板](templates)
 
  
 
@@ -203,3 +210,4 @@ https://docs.gitlab.com/ee/ci/yaml/#allow_failure
  
 
 四、CI上线
+
