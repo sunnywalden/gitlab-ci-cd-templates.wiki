@@ -3,7 +3,7 @@
 
 提供代码质量自动检查机制（详细方案设计请见新CI方案）。
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/readme_pipeline_status.png)
+![pipeline状态](pics/readme_pipeline_status.png)
 
 1.大平台后端工程合并代码触发CI流程自动执行（粒度为服务级别，如merge请求同时修改了user及general，则整个CI流程仅针对user于general应用进行）；
 
@@ -245,11 +245,11 @@ before_script:
 
 进入项目【设置】-【CI/CD】-【变量】
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/ci_cd_all.png)
+![ci/cd](pics/ci_cd_all.png)
 
 ## 定义变量
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/ci_varibles.png)
+![ci变量](pics/ci_varibles.png)
 
 ## 项目CI设置
 
@@ -257,7 +257,7 @@ before_script:
 
 1）触发pipeline代码行为定义，一般默认fetch即可。建议开启浅拷贝，值在1-5之间。
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/ci_git_policy.png)
+![ci拉代码策略](pics/ci_git_policy.png)
 
 2）Timeout最好做自定义（15-30m之间？），否则出现异常可能会导致合并代码等操作挂起。
 
@@ -265,7 +265,7 @@ before_script:
 
 4）覆盖率正则表达式，建议拷贝项目开发语言对应推荐正则即可。
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/coverage_regexs.png)
+![覆盖率正则表达式](pics/coverage_regexs.png)
 
 5）pipeline状态及覆盖率结果badge，选择对应分支，将markdown格式的链接贴到readme即可。
 
@@ -367,13 +367,13 @@ pages_top2:
 
 ## 修改所有后端应用代码并merge到dev分支
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/code_update.png)
+![代码更新](pics/code_update.png)
 
 ## 自动触发CI流程
 
 pipeline详情
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/pipeline_details.png)
+![pipeline详情](pics/pipeline_details.png)
 
 3.3 输出报告
 
@@ -389,28 +389,28 @@ pipeline详情
 
 找到对应的pipeline，点击右侧附件下载按钮，下载静态报告；
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/pipeline_lists.png)
+![pipeline列表](pics/pipeline_lists.png)
 
 解压下载的附件，通过浏览器打开对应应用路径下的index.html;
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/coverage_report_files.png)
+![覆盖率报告文件](pics/coverage_report_files.png)
 
 2）报告详情实例 
  
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/coverage_details.png)
+![覆盖率详情](pics/coverage_details.png)
 
 ### 覆盖率分析图表
 
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/coverage_grafana_dashboard.png)
+![dashboard](pics/coverage_grafana_dashboard.png)
 
  
 
 ### 代码质量分析结果
 
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/sonarqube_projects.png)
+![sonarqube](pics/sonarqube_projects.png)
 
 详情
 
-![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/code_quality_details.png)
+![代码质量](pics/code_quality_details.png)
