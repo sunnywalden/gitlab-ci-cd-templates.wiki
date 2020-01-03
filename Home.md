@@ -245,7 +245,11 @@ before_script:
 
 进入项目【设置】-【CI/CD】-【变量】
 
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/ci_cd_all.png)
+
 ## 定义变量
+
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/ci_varibles.png)
 
 ## 项目CI设置
 
@@ -253,17 +257,21 @@ before_script:
 
 1）触发pipeline代码行为定义，一般默认fetch即可。建议开启浅拷贝，值在1-5之间。
 
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/ci_git_policy.png)
+
 2）Timeout最好做自定义（15-30m之间？），否则出现异常可能会导致合并代码等操作挂起。
 
 3）.gitlab-ci.yml位置，保持默认值即可。
 
 4）覆盖率正则表达式，建议拷贝项目开发语言对应推荐正则即可。
 
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/coverage_regexs.png)
+
 5）pipeline状态及覆盖率结果badge，选择对应分支，将markdown格式的链接贴到readme即可。
 
 ## 项目.gitlab-ci.yml配置
 
-实际上此处仅仅是对模板简单的重用，对pipeline各个job个性化的部分进行重载。此处以项目engineering/tezign-platform进行讲解。
+实际上此处仅仅是对模板简单的重用，对pipeline各个job个性化的部分进行重载。
 
 1）引用模板
 
@@ -359,9 +367,13 @@ pages_top2:
 
 ## 修改所有后端应用代码并merge到dev分支
 
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/code_update.png)
+
 ## 自动触发CI流程
 
 pipeline详情
+
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/pipeline_details.png)
 
 3.3 输出报告
 
@@ -377,24 +389,28 @@ pipeline详情
 
 找到对应的pipeline，点击右侧附件下载按钮，下载静态报告；
 
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/pipeline_lists.png)
+
 解压下载的附件，通过浏览器打开对应应用路径下的index.html;
 
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/coverage_report_files.png)
 
 2）报告详情实例 
  
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/coverage_details.png)
 
 ### 覆盖率分析图表
 
 
- 
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/coverage_grafana_dashboard.png)
 
  
 
 ### 代码质量分析结果
 
 
- 
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/sonarqube_projects.png)
 
 详情
 
- 
+![image](https://github.com/sunnywalden/gitlab-ci-cd-templates/raw/master/pics/code_quality_details.png)
