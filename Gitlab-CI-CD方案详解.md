@@ -404,7 +404,7 @@ pipeline详情
 
 ![dashboard](pics/coverage_grafana_dashboard.png)
 
- 
+注：Grafana模板见grafana_templates/coverage_dashboard.json。
 
 ### 代码质量分析结果
 
