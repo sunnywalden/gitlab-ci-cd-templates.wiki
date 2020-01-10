@@ -5,7 +5,7 @@
 
 ![pipeline状态](pics/readme_pipeline_status.png)
 
-1.大平台后端工程合并代码触发CI流程自动执行（粒度为服务级别，如merge请求同时修改了user及general，则整个CI流程仅针对user于general应用进行）；
+1.工程master或dev分支代码变更触发CI流程自动执行（粒度为服务级别，如merge请求同时修改了user及general，则整个CI流程仅针对user于general应用进行）；
 
 2.CI流程依次为： 【静态代码检查】--> 【编译代码】-->  【执行单元测试】--> 【输出覆盖率报告】;
 
@@ -133,7 +133,6 @@ before_script:
 ```
 .sonarqube_job:
  stage: static_analysis
- image: maven:latest
  variables:
  POM_PATH: "backend/user"
  script:
